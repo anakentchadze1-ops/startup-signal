@@ -1,0 +1,8 @@
+{
+  "name": "Remix CivicRadar",
+  "description": "Vibrant bilingual CFPB-inspired consumer financial complaint intelligence radar with theme clustering, AI Q\u0026A agent, and live accuracy evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
